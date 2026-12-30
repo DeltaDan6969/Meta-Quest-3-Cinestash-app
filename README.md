@@ -2,9 +2,9 @@
 
 Cinestash plays the videos in your own storage. On the headset it opens as a flat window you can move and resize.
 
-The first test version is being checked and will appear here:
+**[Download test version 1](https://github.com/DeltaDan6969/Meta-Quest-3-Cinestash-app/raw/main/Cinestash-Quest-0.3.0-test1.apk)** (28 MB)
 
-**[Download the latest test version](https://github.com/DeltaDan6969/Meta-Quest-3-Cinestash-app/releases/latest)** (the `.apk` file under Assets)
+Checked on an Android 14 test device, not yet on a real headset.
 
 ## Install it
 
